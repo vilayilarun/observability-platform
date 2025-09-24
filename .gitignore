@@ -1,1 +1,3 @@
 infra/requirement.txt
+infra/keys/*
+infra/secrets.tfvars

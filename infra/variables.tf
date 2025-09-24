@@ -61,3 +61,8 @@ variable "data_disk_size_gb" {
   type        = number
   default     = 512
 }
+
+variable "subscription_id" {} 
+variable "tenant_id" {}
+variable "client_id" {}
+variable "client_secret" {}
