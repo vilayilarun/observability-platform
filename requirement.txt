@@ -1,8 +1,0 @@
-Services	Quantity	Specification
-Prometheus	2	B4als- 8(4*2)-CPU, 16-(8*2)-RAM
-Thanos	2	B4als- 8(4*2)-CPU, 16-(8*2)-RAM
-Grafana	1	B4als- 4-CPU-8G-RAM
-Persistent Disk	4	4*512G -PD SSD
-Public IP address	1	 
-Could VPN	1	VPN Gateway
-Networking	 	Cloud network
